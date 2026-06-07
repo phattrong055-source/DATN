@@ -17,6 +17,7 @@ namespace WindowsFormsApp1
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
             Application.Run(new KhachHang());
+            //co le em khong muon co gang nua
         }
     }
 }
